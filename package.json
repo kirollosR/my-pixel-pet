@@ -1,0 +1,17 @@
+{
+  "name": "pip-pixel-pet-watchface",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Retro pixel-art virtual pet watch face (Pip) for Amazfit Active 2 (Round) on Zepp OS 4.x",
+  "scripts": {
+    "generate:assets": "python3 scripts/generate_assets.py",
+    "verify:assets": "python3 scripts/verify_assets.py",
+    "test": "node --test scripts/test_scene_rules.mjs",
+    "build": "zeus build",
+    "preview": "zeus preview",
+    "dev": "zeus dev"
+  },
+  "devDependencies": {
+    "@zeppos/device-types": "^3.0.0"
+  }
+}
